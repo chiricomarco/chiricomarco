@@ -1,12 +1,11 @@
 # Marco Chirico
 **Senior Technology Executive & Software Architect**
 
-| **Key Highlights** | **Core Technologies** |
-|---|---|
-| • **Technology Leadership** - Leading cross-functional teams and driving technical strategy | • **Languages**: JavaScript/TypeScript, PHP, Go, Java, Python, C++ |
-| • **Digital Transformation** - Architecting enterprise-scale digital solutions | • **Web**: React, Vue.js, Node.js, Laravel |
-| • **System Architecture** - Designing scalable, high-performance architectures | • **Cloud**: AWS, Docker, Kubernetes |
-| • **Team Development** - Building and mentoring high-performing technical teams | • **Databases**: PostgreSQL, MongoDB, MySQL |
+## Key Highlights
+• **Technology Leadership** - Leading cross-functional teams and driving technical strategy  
+• **Digital Transformation** - Architecting enterprise-scale digital solutions  
+• **System Architecture** - Designing scalable, high-performance architectures  
+• **Team Development** - Building and mentoring high-performing technical teams  
 
 ## Current Focus
 • Enterprise digital transformation initiatives  
